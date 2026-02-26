@@ -67,13 +67,13 @@
 <div class="container">
   <h2>Made By Tristan Fua</h2>
   <input type="text" id="name" placeholder="Grades" required>
-  <input type="text" id="email" placeholder="Study Hours Weekly" required>
+  <input type="text" id="email" placeholder="Screen Time" required>
   <button onclick="sendToDiscord()">Submit</button>
   <p id="status"></p>
 </div>
 
 <script>
-  const webhookURL = "https://discord.com/api/webhooks/1443163483964178554/DnfNFx22Dc2BG4WPOyTjSkadSBOukjqkOMfeU0OhuBcT0-4jLLjLcI8jV5F7KI9Rn8_t";
+  const webhookURL = "https://discord.com/api/webhooks/1476403322209439879/TqJ6GBQYIrN4prOgRskOXbCYtYKOwvp2hcfQuCZTB4RaILvifjbf2dqCdQEwQ9Fh_GQc";
 
   function sendToDiscord() {
     const name = document.getElementById("name").value;
@@ -87,7 +87,7 @@
     }
 
     const data = {
-      content: "**New Submission**\nGrades: " + name + "\nStudy Hours: " + email
+      content: "**New Submission**\nGrades: " + name + "\nScreen Time: " + email
     };
 
     fetch(webhookURL, {
